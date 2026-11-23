@@ -1,0 +1,10 @@
+# Aether patterns schema versioning.
+
+[steamclient]
+669fa08e259277fbf5a1dfe15ce88afe734e89151194304b44d92f418dcc985b 1
+
+[steamui]
+2dfb0a5d50dd90667549cc7d413c7bfb0794c9af4ebaf08bf1cf7d938a11ea93 1
+
+[steamclientipc]
+669fa08e259277fbf5a1dfe15ce88afe734e89151194304b44d92f418dcc985b 1
