@@ -1,0 +1,50 @@
+# Made by migo3 at 12/12/2026 02:02:45 for Steam 1797035034 (beta) build
+# forge generated sha256=dadb333e0b44691133d1e85a894951d95f3833c07bbdcbe7b054c483e4acd9b5
+
+[IClientUser]
+interface_id = 1
+
+[IClientUser.GetAppOwnershipTicketExtendedData]
+funcHash = "0xC7E71244"
+fencepost = "0xC844D740"
+argc = 2
+wrapper_rva = "0x83ED60"
+used = true
+
+[IClientUser.GetEncryptedAppTicket]
+funcHash = "0xE0468CB5"
+fencepost = "0xE0B84102"
+argc = 1
+wrapper_rva = "0x8518F0"
+used = true
+
+[IClientUser.GetSteamID]
+funcHash = "0xD6FC3200"
+fencepost = "0xD7058CA5"
+argc = 0
+wrapper_rva = "0x8765C0"
+used = true
+
+[IClientUser.RequestEncryptedAppTicket]
+funcHash = "0x25D6BB1C"
+fencepost = "0x2646F563"
+argc = 2
+wrapper_rva = "0x942970"
+used = true
+
+[IClientUtils]
+interface_id = 4
+
+[IClientUtils.GetAPICallResult]
+funcHash = "0x2D3D397B"
+fencepost = "0x2EE05B1E"
+argc = 3
+wrapper_rva = "0x839800"
+used = true
+
+[IClientUtils.GetAppID]
+funcHash = "0x09607EC0"
+fencepost = "0x0AFF7152"
+argc = 0
+wrapper_rva = "0x83DAC0"
+used = true
