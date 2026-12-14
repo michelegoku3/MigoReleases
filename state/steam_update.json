@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "stable": {
+    "approved_build": 1794536281,
+    "min_dll": "1.1.1"
+  },
+  "beta": {
+    "approved_build": 0,
+    "min_dll": null
+  }
+}
