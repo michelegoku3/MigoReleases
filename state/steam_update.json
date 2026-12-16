@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "stable": {
-    "latest_build": 1794536281,
+    "latest_build": 1797451042,
     "approved_build": 1794536281,
     "min_dll": "1.0.3"
   },
