@@ -2,9 +2,9 @@
   "schema_version": 1,
   "stable": {
     "latest_build": 1797451042,
-    "approved_build": 1794536281,
+    "approved_build": 1797451042,
     "min_dll": "1.1.0",
-    "manifest_url": "https://raw.githubusercontent.com/SteamDatabase/SteamTracking/3a31b32cd2b159897dd38192907731b4fdd2147e/ClientManifest/steam_client_win64"
+    "manifest_url": "https://raw.githubusercontent.com/SteamDatabase/SteamTracking/2c67e52d882b5795aa2bd54b05a9cd7a99a1680f/ClientManifest/steam_client_win64"
   },
   "beta": {
     "latest_build": 1797451042,
