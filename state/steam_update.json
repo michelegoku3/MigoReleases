@@ -9,6 +9,6 @@
   "beta": {
     "latest_build": 1797451042,
     "approved_build": 0,
-    "min_dll": "null"
+    "min_dll": null
   }
 }
