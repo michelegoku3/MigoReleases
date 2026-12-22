@@ -1,4 +1,4 @@
-# Made by migo3 at 22/12/2026 05:02:25 for Steam 1797911173 (beta) build
+# Made by migo3 at 22/12/2026 22:03:07 for Steam 1797911173 (stable) build
 # forge generated sha256=86733271337f4da121be79dbf1112373ffe1dc96484e4f5d8882f4bdafe0a8b1
 
 [0x023CE50D]
@@ -155,7 +155,7 @@ confirmed_by = "CSteamController slot 112 is 0x6d48e0"
 [0xD50289B6]
 name = "ProcessPendingLicenseUpdates"
 rva = "0xabec30"
-sig = "48 89 4C 24 ?? 55 53 56 57 41 54 41 55 41 56 41 57 48 8D 6C 24 ?? 48 81 EC 98 00 00 00 83 B9 ?? ?? ?? ?? 00 B8 ?? 25 00"
+sig = "48 89 4C 24 ?? 55 53 56 57 41 54 41 55 41 56 41 57 48 8D 6C 24 ?? 48 81 EC 98 00 00 00 83 B9 ?? ?? ?? ?? 00 B8 50 25 00"
 used = true
 proof = "literal"
 
