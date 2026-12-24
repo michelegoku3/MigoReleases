@@ -7,7 +7,7 @@
     "manifest_url": "https://raw.githubusercontent.com/SteamDatabase/SteamTracking/c1eecd6ea9df93b31679f641b3e1eab416e8cd8d/ClientManifest/steam_client_win64"
   },
   "beta": {
-    "latest_build": 1797911173,
+    "latest_build": 1798075442,
     "approved_build": 0,
     "min_dll": null
   }
